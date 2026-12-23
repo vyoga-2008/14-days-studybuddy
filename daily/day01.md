@@ -56,11 +56,8 @@ I also learned that an AI Agent can perform tasks like a personal assistant rath
 
 ## My Handwritten Notes – Day 1
 
-### Page 1 – Chatbot vs AI Agent
 ![Chatbot vs AI Agent](day01-notes-1.jpg)
 
-### Page 2 – AI, ML, DL and GenAI
 ![AI, ML, DL and GenAI](day01-notes-2.jpg)
 
-### Page 3 – Catching Hallucinations
 ![Hallucination Experiment](day01-notes-3.jpg)
