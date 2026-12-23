@@ -1,6 +1,22 @@
-# StudyBuddy – AI-Powered Study Assistant
+# 14 Days StudyBuddy Challenge 🤖
 
-StudyBuddy is a 14-day project to build an AI-powered learning assistant that helps students understand concepts, practice coding, and improve problem-solving skills using AI, LLMs, RAG, and AI Agents.
+## About
+A 14-day hands-on learning journey focused on Artificial Intelligence, Generative AI, Large Language Models (LLMs), and AI Agents.
 
-## Learning Journey
-Daily notes, experiments, and project progress are documented in the `daily/` folder.
+## Objectives
+- Learn AI and ML fundamentals.
+- Understand Generative AI and LLMs.
+- Explore AI Agents and their architecture.
+- Perform practical experiments.
+- Evaluate AI-generated responses.
+- Document daily learning progress
+
+## Tools
+- Python
+- Git and GitHub
+- Generative AI tools
+
+## Goal
+To gain practical knowledge of AI Agents and develop the skills required to build and evaluate intelligent AI systems.
+
+**Learning → Practicing → Building → Growing 🚀**
