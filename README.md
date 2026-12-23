@@ -1,0 +1,3 @@
+# StudyBuddy – AI-Powered Study Assistant
+
+StudyBuddy is an AI-powered learning assistant designed to help students learn Data Structures and Algorithms effectively. It will explain complex concepts in simple language, provide coding examples, generate practice questions, evaluate student answers, and offer personalized learning guidance using Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Agents.
