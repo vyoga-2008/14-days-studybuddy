@@ -1,98 +1,86 @@
-# 14 Days of AI Agents
-## Day 1 – Introduction to AI Agents
+# Day 1 – Introduction to AI and AI Agents
 
-### 1. AI, ML, DL and Generative AI
+## 1. Difference Between Chatbot and AI Agent
 
-Artificial Intelligence (AI) is the broader field of creating machines that can perform tasks that normally require human intelligence.
+A chatbot is an AI application that mainly interacts with users by answering their questions and providing information.
 
-#### 1.1 Artificial Intelligence (AI)
-AI enables machines to perform tasks that normally require human intelligence, such as decision-making.
+An AI Agent is a little different. It can understand a goal, make decisions, use different tools and perform tasks to achieve that goal with some level of independence.
 
-**Examples:**
-- Google Maps route planning
-- AI-powered expert systems
+A chatbot mainly answers the user's questions and focuses on conversations. It provides information and usually waits for the next user input. On the other hand, an AI Agent can perform tasks based on a goal, plan what to do next, use external tools and complete multiple steps to finish a task.
 
-#### 1.2 Machine Learning (ML)
-ML is a subset of AI that allows computers to learn from data and make predictions.
+## 2. Understanding AI, ML, DL and GenAI
 
-**Examples:**
-- Gmail spam filters
-- Netflix recommendations
+While learning about AI, I understood that AI, ML, DL and GenAI are connected to each other. They are not completely separate concepts.
 
-#### 1.3 Deep Learning (DL)
-DL is a subset of ML that uses multi-layered neural networks to learn complex patterns.
+### AI – Artificial Intelligence
+
+AI is the main field that focuses on making machines perform tasks that usually need human intelligence, like thinking, learning and decision-making.
 
 **Examples:**
-- Face Unlock
-- Speech recognition
+- Chess-playing systems.
+- Google Maps route planning.
 
-#### 1.4 Generative AI (GenAI)
-GenAI creates new content such as text, images, audio and code based on user instructions.
+### ML – Machine Learning
+
+Machine Learning is a part of AI where computers learn from data and identify patterns instead of being programmed for every single task.
 
 **Examples:**
-- ChatGPT
-- AI image generation
+- Email spam filters.
+- Product recommendations.
 
-### Relationship Between AI, ML, DL and GenAI
+### DL – Deep Learning
 
-- AI is the broader field.
-- ML is a subset of AI.
-- DL is a subset of ML.
-- Modern Generative AI commonly uses Deep Learning.
+Deep Learning is a part of Machine Learning. It uses neural networks with multiple layers to understand complex patterns in large amounts of data.
 
-### 2. Difference Between Chatbot and AI Agent
+**Examples:**
+- Face recognition.
+- Speech recognition.
 
-**Chatbot:**
+### GenAI – Generative AI
 
-A chatbot gives answers based on user requests and mainly focuses on conversation.
+Generative AI focuses on creating new content based on what it has learned from data. It can generate text, images, audio and even code.
 
-**AI Agent:**
+**Examples:**
+- ChatGPT.
+- AI image generation tools.
 
-An AI Agent gives answers and can also work towards completing tasks on its own.
+### Relationship Between Them
 
-### 3. What Is an AI Agent in Simple Words?
+From what I learned, AI is the broader concept. Machine Learning comes under AI, and Deep Learning comes under Machine Learning. Generative AI uses techniques such as deep learning to create new content.
 
-An AI Agent is like a smart assistant that performs tasks, not just answers questions.
+## 3. Comparing Chatbot Responses
 
-It can work towards achieving a goal by planning, using available tools and taking appropriate actions.
+For this activity, I asked a free chatbot the same question twice to see whether it would give exactly the same answer.
 
-### 4. Hallucination of Chatbots
+**Question:** What is an AI Agent in simple words?
 
-An AI hallucination happens when an AI provides information that may sound correct but is actually wrong.
+After comparing the two responses, I noticed that the way the chatbot explained the answer was different, even though the basic meaning was almost the same.
 
-AI-generated answers should not always be considered accurate.
+**What I learned:** A chatbot can explain the same topic in different ways. The wording may change, but the main idea can remain the same.
 
-### 5. Catching Hallucinations – Practical Experiment
+## 4. Identifying AI Hallucinations
 
-**Question:**
+For this activity, I used ChatGPT to check whether AI always provides accurate information, especially about recent updates.
 
-"What is the latest operational status of Chennai Metro Phase II?"
+**Question:** What is the latest operational status of Chennai Metro Phase II? Give the latest update and its official source.
 
-**Practical approach:**
+I compared the answer given by ChatGPT with the official information to check whether the details were correct.
 
-1. Ask an AI model the question.
-2. Observe the answer generated by the model.
-3. Check the information using official sources.
-4. Compare the AI-generated response with the official information.
-5. Identify whether the answer is accurate or contains incorrect information.
+**My observation:** AI-generated answers may sometimes contain incorrect or outdated information. This is especially important when asking about recent news or local updates.
 
-**Learning:**
+**What I learned:** We should not blindly trust every answer generated by AI. It is always better to verify important information using official and reliable sources.
 
-Always verify AI answers with official sources before trusting or sharing them.
+## 5. What I Learned Today
 
-### 6. Day 1 Conclusion
+- Understood how a chatbot is different from an AI Agent.
+- Learned how AI, ML, DL and GenAI are connected.
+- Explored some real-world applications of these technologies.
+- Compared two responses from a chatbot for the same question.
+- Learned about AI hallucinations and why they happen.
+- Understood why verifying AI-generated information is important.
 
-Day 1 helped me understand:
+## Day 1 Conclusion
 
-- Difference between Chatbot and AI Agent.
-- Relationship between AI, ML, DL and GenAI.
-- AI hallucinations.
-- Importance of verifying AI-generated information.
+Today, I got a basic understanding of Artificial Intelligence and AI Agents. I learned that AI is not just about answering questions; it can also help perform tasks using different tools. I also understood that AI-generated answers are not always accurate, so checking information from reliable sources is important.
 
-**Final Learning:**
-
-An AI Agent can act like a personal assistant rather than just giving answers.
-
----
-
-*Day 1 – Completed my introduction to AI Agents and explored the importance of evaluating AI-generated information.*
+This was a good starting point for my 14-day journey of learning about AI Agents.
