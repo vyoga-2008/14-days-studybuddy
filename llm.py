@@ -2,29 +2,36 @@
 import os
 from dotenv import load_dotenv
 from langchain_groq import ChatGroq
-from langchain.messages import SystemMessage, HumanMessage
+from langchain_ollama import ChatOllama
 
-# Load environment variables
 load_dotenv()
 
-# Get API key
-api_key = os.getenv("GROQ_API_KEY")
 
-# Initialize the LLM
-llm = ChatGroq(
-    model="openai/gpt-oss-120b",
-    temperature=1.0,
-    api_key=api_key
-)
+def get_llm(provider="ollama", model=None):
+    if provider == "groq":
+        selected_model = model or os.getenv("GROQ_LARGE_MODEL")
 
-# Define messages
-messages = [
-    SystemMessage(content="You are a helpful AI assistant."),
-    HumanMessage(content="What is an AI Agent? Explain in simple words.")
-]
+        return ChatGroq(
+            model=selected_model,
+            api_key=os.getenv("GROQ_API_KEY"),
+            temperature=0
+        )
 
-# Generate response
-response = llm.invoke(messages)
+    elif provider == "ollama":
+        selected_model = model or os.getenv("OLLAMA_MODEL")
 
-# Print response
-print(response.content)
+        return ChatOllama(
+            model=selected_model,
+            temperature=0
+        )
+
+    else:
+        raise ValueError("Unsupported provider")
+
+
+if __name__ == "__main__":
+    llm = get_llm(provider="groq", model=os.getenv("GROQ_SMALL_MODEL"))
+
+    response = llm.invoke("What is Generative AI? Explain simply.")
+
+    print(response.content)
