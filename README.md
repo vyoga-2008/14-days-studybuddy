@@ -9,14 +9,33 @@ A 14-day hands-on learning journey focused on Artificial Intelligence, Generativ
 - Explore AI Agents and their architecture.
 - Perform practical experiments.
 - Evaluate AI-generated responses.
-- Document daily learning progress
+- Document daily learning progress.
 
 ## Tools
 - Python
 - Git and GitHub
-- Generative AI tools
+- LangChain
+- Streamlit
+- Groq
+- Ollama
 
-## Goal
-To gain practical knowledge of AI Agents and develop the skills required to build and evaluate intelligent AI systems.
+## StudyBuddy v0.1
 
-**Learning → Practicing → Building → Growing 🚀**
+An AI-powered study assistant built using Python, LangChain, and Streamlit.
+
+### Features
+- AI-powered chat assistant.
+- Beginner-friendly topic explanations.
+- Automatic flashcard generation.
+- Conversation history using session state.
+- Friendly StudyBuddy persona.
+
+### Application Screenshot
+
+![StudyBuddy App](studybuddy-screenshot.png)
+
+### Run Locally
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
