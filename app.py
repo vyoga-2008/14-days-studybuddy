@@ -6,9 +6,9 @@ from langchain_core.messages import (
     HumanMessage,
     AIMessage
 )
-
 from llm import get_llm
-from chains import study_chain, make_flashcards
+from chains import study_chain, make_flashcards, summarise_chain
+from studybuddy.loaders import load_all
 
 
 # =====================================
@@ -88,6 +88,26 @@ if st.sidebar.button("Explain"):
     else:
         st.sidebar.warning("Please enter a topic.")
 
+
+# Summarise Notes Button
+if st.sidebar.button("Summarise my notes"):
+
+    with st.spinner("Loading and summarising your notes..."):
+
+        documents = load_all("data")
+
+        if documents:
+            text = "\n\n".join(
+                doc.page_content for doc in documents
+            )
+
+            summary = summarise_chain(text)
+
+            st.subheader("Summary of Your Notes")
+            st.write(summary)
+
+        else:
+            st.warning("No study documents found in the data folder.")
 
 # Flashcards Button
 if st.sidebar.button("Flashcards"):

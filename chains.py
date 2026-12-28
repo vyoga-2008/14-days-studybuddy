@@ -80,3 +80,13 @@ def make_quiz(topic):
     """
 
     return quiz_maker.invoke(prompt)
+
+def summarise_chain(text):
+    prompt = ChatPromptTemplate.from_template(
+        "Summarise the following study material "
+        "in 5 clear bullet points for a beginner:\n\n{text}"
+    )
+
+    chain = prompt | get_llm() | StrOutputParser()
+
+    return chain.invoke({"text": text})
