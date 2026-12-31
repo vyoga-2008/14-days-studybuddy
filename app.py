@@ -6,9 +6,11 @@ from langchain_core.messages import (
     HumanMessage,
     AIMessage
 )
+
 from llm import get_llm
 from chains import study_chain, make_flashcards, summarise_chain
 from studybuddy.loaders import load_all
+from studybuddy.rag import ask_question
 
 
 # =====================================
@@ -57,6 +59,9 @@ persona = SystemMessage(
 
 if "messages" not in st.session_state:
     st.session_state.messages = []
+
+if "rag_result" not in st.session_state:
+    st.session_state.rag_result = None
 
 
 # =====================================
@@ -109,6 +114,7 @@ if st.sidebar.button("Summarise my notes"):
         else:
             st.warning("No study documents found in the data folder.")
 
+
 # Flashcards Button
 if st.sidebar.button("Flashcards"):
 
@@ -130,8 +136,69 @@ if st.sidebar.button("Flashcards"):
 
 
 # =====================================
-# 6. DISPLAY CHAT HISTORY
+# 6. ASK MY NOTES (RAG FEATURE)
 # =====================================
+
+st.divider()
+
+st.subheader("📚 Ask My Notes")
+
+st.write(
+    "Ask questions about your uploaded study documents. "
+    "StudyBuddy will retrieve relevant information from your notes."
+)
+
+question = st.text_input(
+    "Enter your question",
+    key="rag_question",
+    placeholder="Example: What are the core components of an AI agent?"
+)
+
+if st.button("Get Answer from My Notes"):
+
+    if question.strip():
+
+        with st.spinner("Searching your notes and generating an answer..."):
+
+            answer, sources = ask_question(question)
+
+            st.session_state.rag_result = {
+                "question": question,
+                "answer": answer,
+                "sources": sources
+            }
+
+    else:
+        st.warning("Please enter a question.")
+
+
+# Display RAG result
+if st.session_state.rag_result:
+
+    result = st.session_state.rag_result
+
+    st.markdown("### 💡 Answer")
+
+    st.write(result["answer"])
+
+    with st.expander("📄 View Sources"):
+
+        if result["sources"]:
+
+            for source in result["sources"]:
+                st.write(f"- {source}")
+
+        else:
+            st.write("No supporting sources displayed.")
+
+
+# =====================================
+# 7. DISPLAY CHAT HISTORY
+# =====================================
+
+st.divider()
+
+st.subheader("💬 Chat with StudyBuddy")
 
 for message in st.session_state.messages:
 
@@ -140,7 +207,7 @@ for message in st.session_state.messages:
 
 
 # =====================================
-# 7. CHAT INPUT
+# 8. CHAT INPUT
 # =====================================
 
 if prompt := st.chat_input("Ask me anything you are studying"):
